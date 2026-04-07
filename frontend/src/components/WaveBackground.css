@@ -1,0 +1,48 @@
+.wave-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.wave-layer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 200%;
+  height: 200px;
+  opacity: 0.06;
+  animation: wave 20s linear infinite;
+}
+
+.wave1 {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120'%3E%3Cpath d='M0,60 C200,120 400,0 600,60 C800,120 1000,0 1200,60 L1200,120 L0,120 Z' fill='%2300c8ff'/%3E%3C/svg%3E") repeat-x;
+  background-size: 600px 200px;
+  animation-duration: 18s;
+}
+
+.wave2 {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120'%3E%3Cpath d='M0,80 C150,20 350,100 600,50 C850,0 1050,90 1200,40 L1200,120 L0,120 Z' fill='%2300e5c8'/%3E%3C/svg%3E") repeat-x;
+  background-size: 700px 200px;
+  animation-duration: 25s;
+  animation-direction: reverse;
+  opacity: 0.04;
+}
+
+.wave3 {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120'%3E%3Cpath d='M0,40 C300,100 600,0 900,70 C1050,100 1150,20 1200,50 L1200,120 L0,120 Z' fill='%230040ff'/%3E%3C/svg%3E") repeat-x;
+  background-size: 800px 200px;
+  animation-duration: 30s;
+  opacity: 0.03;
+}
+
+.bg-particles { position: absolute; inset: 0; }
+
+.particle {
+  position: absolute;
+  background: var(--accent);
+  border-radius: 50%;
+  opacity: 0.3;
+  animation: float var(--dur, 4s) ease-in-out infinite;
+}
